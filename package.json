@@ -1,0 +1,12 @@
+{
+  "name": "excuse-generator-ai",
+  "version": "1.0.0",
+  "description": "A simple Node.js script to generate random excuses.",
+  "main": "excuse-generator.js",
+  "scripts": {
+    "start": "node excuse-generator.js"
+  },
+  "keywords": ["excuse", "generator", "random"],
+  "author": "",
+  "license": "ISC"
+}
